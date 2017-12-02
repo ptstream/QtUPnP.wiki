@@ -1,5 +1,5 @@
 After publishing "QtUPnP" with its test's program "chupnp", I published AIVCtrl.
-It is a control point to browse media servers and to drive media renderer.
+It is a control point to browse media servers and to drive media renderers.
 Of course it uses QtUPnP library.
 AIVCtrl is built like a phone or a remote control. It is similar at a player on mobil systems.
 The main functionalities are:
