@@ -1,0 +1,1 @@
+The 1.1.3 version is now released. Please see changelog file.
